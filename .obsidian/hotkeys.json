@@ -1,0 +1,18 @@
+{
+  "inline-encrypter:decrypt": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "D"
+    }
+  ],
+  "inline-encrypter:encrypt": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "E"
+    }
+  ]
+}

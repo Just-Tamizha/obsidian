@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "6fc67bb7f4ccd3d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "0eef73b012408591",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9e7c9f9fe8c082cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Website/store.pingtamizha.com.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "store.pingtamizha.com"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "20ce74b9b0551bdc",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f60b7e5b2f5d886",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "168e16bd2c295d93",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "569a43818976f1a8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5e88fa18317a0afa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 209.5
+  },
+  "right": {
+    "id": "3801c2ac729834a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d8b55884660c3dd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1ffaa8b0bb6d4eb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "YouTube/PingDeveloper.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for PingDeveloper"
+            }
+          },
+          {
+            "id": "a9ec44cabebbc5a8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Notes/2025-07-06.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-07-06"
+            }
+          },
+          {
+            "id": "b242ad013f43d349",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "285df8ce571d633a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Game/PUBG Mobile.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of PUBG Mobile"
+            }
+          },
+          {
+            "id": "9dc45c03f1affc9c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false,
+      "hide-folders:Show hidden folders": false
+    }
+  },
+  "active": "9e7c9f9fe8c082cb",
+  "lastOpenFiles": [
+    "Website/url.pingtamizha.com.md",
+    "Website/store.pingtamizha.com.md",
+    "Website/pingtamizha.com.md",
+    "Notes/07-08-2025.md",
+    "Website/crm.pingtamizha.com.md",
+    "Softwares/Bitwarden.md",
+    "Game/PUBG Mobile.md",
+    "Notes/31-07-2025.md",
+    "Notes/06-08-2025.md",
+    "Notes/05-08-2025.md",
+    "Notes/03-08-2025.md",
+    "Softwares/Obsidian.md",
+    "Softwares/Discord.md",
+    "AttachmentsFiles/favicon.ico",
+    "YouTube/PingDeveloper.md",
+    "YouTube/PingGamer.md",
+    "Website/Website Information.md",
+    "Website/PingTamizha.md",
+    "Website/Apps/crm.pingtamizha.com.md",
+    "Website/Apps/pingtamizha.com.md",
+    "Website/Apps/url.pingtamizha.com.md",
+    "Website/Apps/Untitled 1.md",
+    "Website/Apps",
+    "README.md",
+    "System/Server Tamizha.md",
+    "System/Beast PC.md",
+    "Freelance/Test.io/Bugs.md",
+    "AttachmentsFiles/image.png",
+    "Website/Website Structure.canvas",
+    "Freelance/Test.io",
+    "Freelance",
+    "Learning/C-Sharp/Concepts",
+    "Learning/C-Sharp",
+    "AttachmentsFiles/PingGamer.jpg",
+    "AttachmentsFiles/{FB9C0D19-F6F4-41A6-AF13-10EE3BFD1A72}.png",
+    "AttachmentsFiles/Pasted image 20250708183416.png",
+    "AttachmentsFiles/{C95EA2E1-A5E6-4B96-BC29-94914A391FD7}.png",
+    "Game",
+    "Notes/New Text Document.json",
+    "Notes/New Text Document.txt",
+    "Untitled.canvas",
+    "Notes",
+    "AttachmentsFiles/{7F98CA32-B024-4DA6-8B5B-00490215FE06}.png"
+  ]
+}
